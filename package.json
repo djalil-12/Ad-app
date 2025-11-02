@@ -1,0 +1,35 @@
+{
+  "name": "reward-app",
+  "homepage": "https://djalil-12.github.io/Reward-app",
+  "version": "1.0.0",
+  "description": "A simple application for earning rewards by watching ads and withdrawing earnings. Users can manage their profile and withdrawal methods.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -b gh-pages -d dist"
+  },
+  "keywords": [
+    "react",
+    "rewards",
+    "ads",
+    "tailwind"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "gh-pages": "^6.1.1",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.13"
+  }
+}
